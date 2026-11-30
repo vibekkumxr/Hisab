@@ -1,7 +1,7 @@
 {
   "name": "Hisab",
-  "short_name": "hisab",
-  "start_url": "/hisab/",
+  "short_name": "Hisab",
+  "start_url": "/Hisab/",
   "scope": "/",
   "display": "standalone",
   "background_color": "#ffffff",
